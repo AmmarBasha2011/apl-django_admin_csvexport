@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة django_admin_csvexport للغة APL
 
 مكتبة csvexport للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `csvexport`.
